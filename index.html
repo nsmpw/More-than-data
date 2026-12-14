@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>More Than Data</title>
+  <meta name="description" content="More Than Data — an exploration of human identity through computational portraiture.">
+  <meta name="color-scheme" content="light">
+  <!-- Favicon: a pink circle (same pink as the writing, #A62F64) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23A62F64'/%3E%3C/svg%3E">
+  <link rel="alternate icon" type="image/png" href="data:image/png;base64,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">
+  <style>
+
+    /* ==========================================================================
+       MORE THAN DATA — styles
+       01 Fonts · 02 Design system · 03 Layout · 04 Header · 05 Writing side
+       06 Portrait side · 07 Panels · 08 Motion · 09 Small screens
+       ========================================================================== */
+
+    /* 01  FONTS ---------------------------------------------------------------
+       PP Neue Montreal Regular (Pangram Pangram). Place your licensed file in
+       /fonts as PPNeueMontreal-Regular.woff2 (or .woff / .otf). Until it is
+       there, DM Sans (SIL OFL, included in /fonts) is used. */
+    @font-face {
+      font-family: 'PP Neue Montreal';
+      src: url('fonts/PPNeueMontreal-Regular.woff2') format('woff2'),
+           url('fonts/PPNeueMontreal-Regular.woff') format('woff'),
+           url('fonts/PPNeueMontreal-Regular.otf') format('opentype');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'DM Sans';
+      src: url('fonts/dm-sans-latin-ext-400-normal.woff2') format('woff2');
+      font-weight: 400;
+      font-display: swap;
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'DM Sans';
+      src: url('fonts/dm-sans-latin-400-normal.woff2') format('woff2');
+      font-weight: 400;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* 02  DESIGN SYSTEM ------------------------------------------------------ */
+    :root {
+      --color-ground: #FBF8EE;      /* writing side and panels */
+      --color-writing: #A62F64;     /* the typed text and all interface text */
+      --color-soft: rgba(166, 47, 100, 0.45);   /* placeholder */
+      --color-rule: rgba(166, 47, 100, 0.22);
+      --color-gold: #BFA14C;        /* portrait side — keep equal to GROUND in the script */
+      --color-on-gold: #F3EDE0;
+
+      --font-main: 'PP Neue Montreal', 'DM Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      --text-ui: 1rem;                                           /* header, controls, notes */
+      --text-small: 0.875rem;
+      --text-writing: clamp(1.4rem, 0.95rem + 1.15vw, 2.1rem);   /* the writing */
+      --text-panel-title: clamp(2.2rem, 1.4rem + 3vw, 4.4rem);
+      --leading-writing: 1.22;
+      --tracking-writing: -0.02em;
+
+      --pad: clamp(1rem, 1.6vw, 1.5rem);        /* header and pane padding */
+      --chrome-height: 4rem;                     /* approx. header height, used to size the portrait */
+      --portrait-pane-width: min(50vw, calc((100dvh - var(--chrome-height)) * 0.8));
+      --portrait-pane-height-mobile: 46vh;
+    }
+
+    /* 03  LAYOUT ---------------------------------------------------------------
+       Header · split screen (writing | portrait), in one screen.
+       All interface text is set in capitals; only the writing area
+       (its "Who are you?" placeholder and what is typed) keeps its own case. */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr);
+      height: 100vh;
+      height: 100dvh;
+      background: var(--color-ground);
+      color: var(--color-writing);
+      font-family: var(--font-main);
+      font-size: var(--text-ui);
+      line-height: 1.4;
+      text-transform: uppercase;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, p, ol, ul, dl, dd { margin: 0; font-weight: 400; }
+    button { font: inherit; color: inherit; text-transform: inherit; }
+    a { color: inherit; }
+    :focus-visible { outline: 1.5px solid var(--color-writing); outline-offset: 3px; }
+    ::selection { background: var(--color-writing); color: var(--color-ground); }
+    .visually-hidden {
+      position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0;
+      overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+
+    /* Text links and controls: plain words, underlined on hover */
+    .link {
+      appearance: none; border: 0; background: none; padding: 0; cursor: pointer;
+      text-decoration: none; color: var(--color-writing);
+    }
+    .link:hover { text-decoration: underline; text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+
+    /* 04  HEADER ----------------------------------------------------- */
+    .site-header {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+      padding: var(--pad);
+    }
+    .site-header nav { display: flex; gap: 0.9rem; }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) var(--portrait-pane-width);
+      min-height: 0;
+    }
+
+    /* 05  WRITING SIDE -------------------------------------------------------- */
+    .write-pane {
+      display: flex; flex-direction: column;
+      min-height: 0;
+      padding: 1.5rem var(--pad) 0 calc(var(--pad) + 0.4rem);
+    }
+    .writing {
+      position: relative;
+      flex: 1;
+      display: flex;
+      min-height: 0;
+      font-size: var(--text-writing);
+      line-height: var(--leading-writing);
+      letter-spacing: var(--tracking-writing);
+    }
+    .writing textarea {
+      flex: 1;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--color-writing);
+      caret-color: var(--color-writing);
+      font: inherit;
+      resize: none;
+      outline: none;
+      overflow-y: auto;
+      text-transform: none;
+    }
+    .writing textarea::placeholder { color: var(--color-soft); opacity: 1; text-transform: none; }
+    /* The instruction sits under the placeholder and leaves once writing begins */
+    .instruction {
+      position: absolute;
+      top: calc(var(--text-writing) * var(--leading-writing) + 0.4rem);
+      left: 0;
+      font-size: var(--text-ui);
+      line-height: 1.4;
+      letter-spacing: 0;
+      pointer-events: none;
+      transition: opacity 200ms ease;
+    }
+    .writing.has-text .instruction { opacity: 0; }
+
+    .reflection { padding-top: 1rem; transition: opacity 300ms ease; }
+    .reflection[hidden] { display: block; visibility: hidden; opacity: 0; }
+    .reflection-question { font-size: var(--text-writing); line-height: var(--leading-writing); letter-spacing: var(--tracking-writing); }
+    .reflection-note { margin-top: 0.35rem; font-size: var(--text-small); max-width: 46ch; opacity: 0.8; }
+
+    .controls {
+      margin-top: 1rem;
+      display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+      padding: 0.4rem 0 var(--pad);
+    }
+    .controls .actions { display: flex; gap: 1.1rem; }
+    .controls .link[hidden] { display: none; }
+    .count { font-variant-numeric: tabular-nums; }
+
+    /* 06  PORTRAIT SIDE ------------------------------------------------------- */
+    .portrait-pane {
+      position: relative;
+      background: var(--color-gold);
+      overflow: hidden;
+    }
+    .portrait-stage, .portrait-stage svg { display: block; width: 100%; height: 100%; }
+    .portrait-empty {
+      position: absolute; left: var(--pad); bottom: var(--pad);
+      color: var(--color-on-gold);
+    }
+    .portrait-empty[hidden] { display: none; }
+
+    /* 07  PANELS: HOW IT WORKS / ABOUT ----------------------------------------
+       Full-screen editorial views; the main page stays as it was underneath. */
+    .panel {
+      width: 100%; max-width: none; height: 100%; max-height: none;
+      margin: 0; padding: 0; border: 0;
+      background: var(--color-ground); color: var(--color-writing);
+      overflow-y: auto;
+    }
+    .panel::backdrop { background: var(--color-ground); }
+    .panel-bar {
+      position: sticky; top: 0;
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding: var(--pad);
+      background: var(--color-ground);
+    }
+    .panel-body {
+      text-transform: none;          /* panel content keeps normal case; the bar above stays in capitals */
+      max-width: 46rem;
+      padding: clamp(2rem, 8vh, 5rem) calc(var(--pad) + 0.4rem) 6rem;
+    }
+    .panel-title {
+      font-size: var(--text-panel-title);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      margin-bottom: 2rem;
+    }
+    .panel-lede { font-size: var(--text-writing); line-height: var(--leading-writing); letter-spacing: var(--tracking-writing); margin-bottom: 2.5rem; }
+    .panel h3 { margin: 2.75rem 0 0.75rem; font-size: var(--text-small); opacity: 0.7; }
+    .panel p + p { margin-top: 0.9rem; }
+    .rules { list-style: none; padding: 0; border-top: 1px solid var(--color-rule); }
+    .rules li { display: grid; grid-template-columns: 13rem 1fr; gap: 1.25rem; padding: 0.85rem 0; border-bottom: 1px solid var(--color-rule); }
+    .rules strong { font-weight: 400; }
+    .panel .note { margin-top: 1.25rem; font-size: var(--text-small); opacity: 0.8; }
+    .panel .statement { margin-top: 4rem; font-size: var(--text-writing); line-height: var(--leading-writing); letter-spacing: var(--tracking-writing); }
+
+    /* 08  MOTION -------------------------------------------------------------- */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+
+    /* 09  SMALL SCREENS --------------------------------------------------------
+       Header, then the portrait (pinned while writing), then the writing side. */
+    @media (max-width: 820px) {
+      body { display: block; height: auto; }
+      .split { grid-template-columns: minmax(0, 1fr); }
+      .portrait-pane { order: -1; position: sticky; top: 0; z-index: 1; height: var(--portrait-pane-height-mobile); }
+      .write-pane { min-height: calc(100vh - var(--portrait-pane-height-mobile)); }
+      .writing textarea { min-height: 12rem; }
+      .rules li { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="link" href="#about" data-open-panel="about">More Than Data</a>
+    <nav aria-label="Project">
+      <a class="link" href="#how-it-works" data-open-panel="how-it-works">How It Works</a>
+      <a class="link" href="#about" data-open-panel="about">About</a>
+    </nav>
+  </header>
+
+  <main class="split">
+    <!-- Left: writing -->
+    <section class="write-pane" aria-label="Writing">
+      <div class="writing" id="writing-area">
+        <label for="writing" class="visually-hidden">Who are you?</label>
+        <textarea id="writing" name="writing" maxlength="8000" placeholder="Who are you?"
+                  spellcheck="true" autocomplete="off" aria-describedby="instruction"></textarea>
+        <p id="instruction" class="instruction">Share as much or as little as you like.</p>
+      </div>
+
+      <div id="reflection" class="reflection" aria-live="polite" hidden>
+        <p class="reflection-question">Does this represent you?</p>
+        <p class="reflection-note">This portrait is a representation of your writing, not necessarily a representation of who you are.</p>
+      </div>
+
+      <div class="controls">
+        <div class="actions">
+          <button id="clear" class="link" type="button">Clear</button>
+          <button id="download" class="link" type="button" hidden>Download Portrait</button>
+        </div>
+        <span id="count" class="count" aria-live="off">00 words</span>
+      </div>
+    </section>
+
+    <!-- Right: blank gold until writing begins, then the portrait -->
+    <section class="portrait-pane" aria-label="Portrait">
+      <div id="portrait-stage" class="portrait-stage"></div>
+      <p id="portrait-empty" class="portrait-empty">Your portrait will appear here.</p>
+    </section>
+  </main>
+
+  <!-- ============================ HOW IT WORKS ============================
+       Every relationship below is implemented in the script further down.
+       If you change a rule there, change its description here. -->
+  <dialog id="how-it-works" class="panel" aria-labelledby="hiw-title">
+    <div class="panel-bar">
+      <span>More Than Data</span>
+      <button class="link" type="button" data-close-panel>Close</button>
+    </div>
+    <div class="panel-body">
+      <h2 id="hiw-title" class="panel-title">How It Works</h2>
+      <p class="panel-lede">The portrait is drawn from the structure of your writing, not its meaning. Nothing is interpreted. Selected characteristics are measured and translated into visual elements through rules set by the designer.</p>
+
+      <h3>What is measured, and what it does</h3>
+      <ol class="rules">
+        <li><strong>Reading order → Placement</strong><p>The gold field fills one cell per character, left to right and top to bottom, like type on a page. Spaces stay empty; punctuation and numbers leave a small dark mark. Words take their places around the head in the order they were written, spiralling outward, so earlier words never move. Where the three most frequent letters first appear places the translucent discs in the face.</p></li>
+        <li><strong>Letters → Repetition &amp; colour</strong><p>Each letter has a fixed mark and a fixed colour from a palette of twelve, assigned by its position in the alphabet, so frequent letters recur most. The five most frequent letters supply the eye rings, neck, nose and shoulder bands. Colours carry no meaning.</p></li>
+        <li><strong>Word length → Scale</strong><p>Each word becomes a shape around the head, sized by its number of letters: one to three letters a circle, four to five a square, six to seven a triangle, eight or more a bar. Average word length sets the width of the head; the first and second halves of the writing set the two eyes.</p></li>
+        <li><strong>Sentences → Layering</strong><p>Each sentence becomes a band across the face, and each word a cell within it, as wide as the word is long. The words of the first sentence form the mouth.</p></li>
+        <li><strong>Word count → Density</strong><p>The more you write, the more of the field fills and the more shapes and fine marks appear. Long writing wraps around the field in smaller layers. A denser portrait is not a more complete person.</p></li>
+        <li><strong>Punctuation → Orientation</strong><p>Each mark has a fixed angle: full stop 0°, comma 15°, semicolon 30°, question mark 35°, colon 90°, exclamation mark −20°, dash −10°. Shapes turn to the mark that closes their clause; the average turns the field marks, brows and collar, and tilts the head slightly.</p></li>
+        <li><strong>Repeated words → Pattern</strong><p>A repeated word becomes a rosette in the collar, drawn once for each time it appears, with one petal per letter. Its cells in the face are striped.</p></li>
+        <li><strong>Distinct letters → Eyes</strong><p>The number of different letters used sets how many rings each eye contains.</p></li>
+        <li><strong>Paragraphs → Shoulders</strong><p>Each paragraph adds a band across the shoulders, up to six.</p></li>
+        <li><strong>Every letter → The strip</strong><p>The strip along the bottom records each letter read, in order, as a stripe in its colour, its height set by its position in the alphabet.</p></li>
+      </ol>
+      <p class="note">The same writing always produces the same portrait. Small variations, such as the outline of the head, come from sequences seeded by your text rather than chance. These relationships are creative decisions, not scientific interpretations of personality.</p>
+
+      <h3>Your information</h3>
+      <p>Your writing is processed entirely within your browser. It is not sent to a server or an AI model, and it is not saved: there is no account, database, cookie or analytics. Clear removes your writing and portrait; closing the page discards them. Download Portrait creates the image on your own device, and what you do with it is your decision.</p>
+    </div>
+  </dialog>
+
+  <!-- ================================ ABOUT ================================
+       Replace the text in each section with your final copy. -->
+  <dialog id="about" class="panel" aria-labelledby="about-title">
+    <div class="panel-bar">
+      <span>More Than Data</span>
+      <button class="link" type="button" data-close-panel>Close</button>
+    </div>
+    <div class="panel-body">
+      <h2 id="about-title" class="panel-title">About</h2>
+
+      <!-- Research question -->
+      <p class="panel-lede">Can a machine represent who we are through the information we give it?</p>
+
+      <!-- Project background -->
+      <h3>Background</h3>
+      <p>More Than Data is an exploration of human identity through computational portraiture. The project invites individuals to describe themselves through writing and encounter a visual representation constructed from selected measurable characteristics of their words.</p>
+      <p>Rather than interpreting the personal meaning behind someone's writing, the system translates its structure into visual elements. The resulting portrait reflects both the information provided by the individual and the computational relationships established by the designer.</p>
+      <p>The purpose of the project is not to establish whether a machine can accurately represent someone. Instead, it creates an opportunity to question how representations are constructed, what they communicate and what remains absent.</p>
+
+      <!-- Data Distance -->
+      <h3>Data Distance</h3>
+      <p>Data Distance describes the distance between an individual's lived identity and the representation constructed from selected information about them.</p>
+      <p>A representation can communicate something genuine about someone without communicating everything that makes them who they are. This distance does not necessarily disappear when more information becomes available.</p>
+    </div>
+  </dialog>
+
+  <script>
+
+    /* ==========================================================================
+       MORE THAN DATA — script
+       An exploration of human identity through computational portraiture.
+       Naomi Sumampow · Parsons School of Design · AI, Creativity, & Society · Fall 2026
+
+       Everything in this file runs inside the participant's browser.
+       Nothing is sent anywhere, nothing is written to localStorage,
+       sessionStorage or cookies. Writing lives only in page memory.
+
+       CONTENTS
+       01  Configuration — palette, portrait dimensions, limits, rule tables
+       02  Utilities     — hashing, seeded random numbers, maths, SVG helpers
+       03  Text analysis — measuring the writing (no interpretation)
+       04  Portrait generation — translating measurements into an SVG composition
+       05  Interface     — draws the portrait as you write; Clear; panels
+       06  Download      — PNG made in the browser
+       ========================================================================== */
+
+    'use strict';
+
+    /* ==========================================================================
+       01  CONFIGURATION
+       Change these values to adjust the visual system. The structure (canvas
+       proportions, face position, vocabulary) is fixed by the designer; the
+       writing only moves things within these bounds.
+       ========================================================================== */
+
+    const GENERATOR_VERSION = '1.0';
+
+    const PORTRAIT = {
+      width: 800,
+      height: 1000,
+      registerHeight: 56,         // the measurement strip at the bottom of every portrait
+      headCenterX: 400,
+      headCenterY: 408,
+      headWidthMin: 158,          // half-width of the head, in SVG units
+      headWidthMax: 214,
+      headAspect: 1.27,           // head height / head width (fixed proportion)
+      maxFragments: 72,           // words drawn as fragments around the head
+      maxFaceBands: 9,            // sentences drawn as bands inside the face
+      maxCellsPerBand: 9,         // words drawn as cells inside one band
+      maxRegisterTicks: 260,      // letters drawn in the measurement strip
+      maxRosettes: 14,            // repeated-word motifs in the collar
+      maxMarks: 140,              // fine marks inside the face
+      fieldColumns: 14,           // ornamental field grid (fixed); the writing fills it cell by cell
+      fieldLayersMax: 3,          // long writing wraps around the field up to this many times
+    };
+
+    /* The portrait palette. Each letter of the alphabet is permanently assigned
+       one of these colours by its position in the alphabet (a → 0, b → 1 … wrapping
+       around). Colours carry no meaning; the assignment is purely positional. */
+    const PALETTE = [
+      { name: 'jade',       hex: '#7FA98C' },
+      { name: 'terracotta', hex: '#B5573B' },
+      { name: 'oxblood',    hex: '#6B2C27' },
+      { name: 'olive',      hex: '#6E6A3B' },
+      { name: 'sage',       hex: '#97A388' },
+      { name: 'deep teal',  hex: '#2E4D4C' },
+      { name: 'prussian',   hex: '#253A5A' },
+      { name: 'dusty blue', hex: '#8DA2B4' },
+      { name: 'rose clay',  hex: '#C98E7B' },
+      { name: 'blush',      hex: '#E4ADA6' },
+      { name: 'umber',      hex: '#5A4636' },
+      { name: 'ink',        hex: '#22211F' },
+    ];
+
+    /* The ground. Fixed for every portrait — a Klimt-like gold — so that every
+       mark on it has been added by the writing. */
+    const GROUND = { name: 'gold', hex: '#BFA14C' };
+
+    const INK = '#22211F';
+    const BONE = '#F3EDE0';
+
+    /* Punctuation → orientation. Each mark is assigned a fixed angle (degrees).
+       These are creative decisions, not readings of emotion. */
+    const PUNCTUATION_RULES = {
+      period:      { label: 'Full stop',         angle: 0 },
+      comma:       { label: 'Comma',             angle: 15 },
+      semicolon:   { label: 'Semicolon',         angle: 30 },
+      colon:       { label: 'Colon',             angle: 90 },
+      question:    { label: 'Question mark',     angle: 35 },
+      exclamation: { label: 'Exclamation mark',  angle: -20 },
+      dash:        { label: 'Dash / hyphen',     angle: -10 },
+      quote:       { label: 'Quotation mark',    angle: 8 },
+      parenthesis: { label: 'Bracket',           angle: 55 },
+      ellipsis:    { label: 'Ellipsis',          angle: 45 },
+      other:       { label: 'Other mark',        angle: 20 },
+    };
+
+    /* Ornamental field motifs. Each letter is permanently assigned one motif by
+       its alphabet position (a → circle, b → square, c → line …). */
+    const FIELD_MOTIFS = ['ring', 'square', 'line', 'half-disc', 'cross', 'pair'];
+
+    /* ==========================================================================
+       02  UTILITIES
+       ========================================================================== */
+
+    /** 32-bit string hash (cyrb53 variant). Same text → same number. */
+    function hashString(str) {
+      let h1 = 0xdeadbeef ^ str.length;
+      let h2 = 0x41c6ce57 ^ str.length;
+      for (let i = 0; i < str.length; i++) {
+        const ch = str.charCodeAt(i);
+        h1 = Math.imul(h1 ^ ch, 2654435761);
+        h2 = Math.imul(h2 ^ ch, 1597334677);
+      }
+      h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+      h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+      return (h1 ^ h2) >>> 0;
+    }
+
+    /** Seeded pseudo-random generator (mulberry32). Replaces Math.random so the
+        same writing always yields the same portrait. */
+    function createSeededRandom(seed) {
+      let a = seed >>> 0;
+      return function random() {
+        a = (a + 0x6d2b79f5) >>> 0;
+        let t = a;
+        t = Math.imul(t ^ (t >>> 15), t | 1);
+        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    /** Map value from [inMin, inMax] to [outMin, outMax], clamped. */
+    const mapRange = (value, inMin, inMax, outMin, outMax) =>
+      lerp(outMin, outMax, clamp((value - inMin) / (inMax - inMin || 1), 0, 1));
+    /** A stable random value for one element, derived from its own content and
+        index, so earlier parts of a portrait stay put as more is written. */
+    function stableRandom(...parts) {
+      return createSeededRandom(hashString(parts.join('|')))();
+    }
+
+    /** Round for compact SVG output. */
+    const r2 = (n) => Math.round(n * 100) / 100;
+
+    function escapeXml(value) {
+      return String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&apos;');
+    }
+
+    /** Build one SVG element as a string. Only numbers, palette colours and
+        fixed labels ever reach these attributes; participant text never does. */
+    function svgEl(tag, attrs, children) {
+      let out = '<' + tag;
+      for (const key in attrs) {
+        if (attrs[key] === undefined || attrs[key] === null) continue;
+        const v = typeof attrs[key] === 'number' ? r2(attrs[key]) : attrs[key];
+        out += ' ' + key + '="' + escapeXml(v) + '"';
+      }
+      return children === undefined ? out + '/>' : out + '>' + children + '</' + tag + '>';
+    }
+
+    function pad3(n) {
+      return String(n).padStart(3, '0');
+    }
+
+    /* ==========================================================================
+       03  TEXT ANALYSIS
+       The system identifies smaller measurable units (letters, words, sentences,
+       punctuation, repetition) — a borrowed step from content analysis — and
+       deliberately stops at measurement. It draws no conclusions about the writer.
+       ========================================================================== */
+
+    /** Reduce a letter to a comparable key: lower case, accents removed
+        (é → e). Non-Latin letters keep their own character. */
+    function letterKey(ch) {
+      const base = Array.from(ch.normalize('NFD'))[0] || ch;
+      return base.toLowerCase();
+    }
+
+    /** Position of a letter key in the alphabet (a = 0 … z = 25). Letters outside
+        a–z use their Unicode code point so they still map deterministically. */
+    function alphabetIndex(key) {
+      const code = key.codePointAt(0);
+      return code >= 97 && code <= 122 ? code - 97 : code;
+    }
+
+    function letterColor(key) {
+      return PALETTE[alphabetIndex(key) % PALETTE.length];
+    }
+
+    function letterMotif(key) {
+      return FIELD_MOTIFS[alphabetIndex(key) % FIELD_MOTIFS.length];
+    }
+
+    function classifyPunctuation(ch) {
+      if (ch === '.') return 'period';
+      if (ch === ',' || ch === '、' || ch === '，') return 'comma';
+      if (ch === ';' || ch === '；') return 'semicolon';
+      if (ch === ':' || ch === '：') return 'colon';
+      if (ch === '?' || ch === '？' || ch === '¿') return 'question';
+      if (ch === '!' || ch === '！' || ch === '¡') return 'exclamation';
+      if (/[-‐‑‒–—―]/.test(ch)) return 'dash';
+      if (/["'“”‘’«»「」『』]/.test(ch)) return 'quote';
+      if (/[()[\]{}（）]/.test(ch)) return 'parenthesis';
+      if (ch === '…' || ch === '。') return ch === '…' ? 'ellipsis' : 'period';
+      return 'other';
+    }
+
+    /**
+     * Measure the writing. Returns plain numbers and lists only.
+     * @param {string} rawText
+     */
+    function analyzeText(rawText) {
+      const text = String(rawText || '').normalize('NFC').trim();
+      const length = text.length || 1;
+
+      /* --- Letters ----------------------------------------------------------- */
+      const letters = [];                 // { key, index } in reading order
+      const letterCounts = new Map();     // key → count
+      for (const match of text.matchAll(/\p{L}/gu)) {
+        const key = letterKey(match[0]);
+        letters.push({ key, index: match.index });
+        letterCounts.set(key, (letterCounts.get(key) || 0) + 1);
+      }
+      const firstSeen = new Map();
+      letters.forEach((l, i) => { if (!firstSeen.has(l.key)) firstSeen.set(l.key, i); });
+      const letterFrequency = Array.from(letterCounts, ([key, count]) => ({
+        key,
+        count,
+        firstPosition: letters[firstSeen.get(key)].index / length,
+      })).sort((a, b) => b.count - a.count || firstSeen.get(a.key) - firstSeen.get(b.key));
+      const repeatedLetters = letterFrequency.filter((l) => l.count > 1);
+      let doubledLetters = 0;             // consecutive identical letters, e.g. "ll"
+      for (let i = 1; i < letters.length; i++) {
+        if (letters[i].key === letters[i - 1].key && letters[i].index === letters[i - 1].index + 1) doubledLetters++;
+      }
+
+      /* --- Punctuation ------------------------------------------------------- */
+      const punctuation = [];             // { type, index, angle }
+      const punctuationCounts = {};
+      for (const match of text.matchAll(/\p{P}/gu)) {
+        const ch = match[0];
+        const i = match.index;
+        // Apostrophes and hyphens inside a word ("I'm", "well-known") belong to the word.
+        if (/['’\-]/.test(ch) && /[\p{L}\p{N}]/u.test(text[i - 1] || '') && /[\p{L}\p{N}]/u.test(text[i + 1] || '')) continue;
+        const type = classifyPunctuation(ch);
+        punctuation.push({ type, index: i, angle: PUNCTUATION_RULES[type].angle });
+        punctuationCounts[type] = (punctuationCounts[type] || 0) + 1;
+      }
+
+      /* --- Sentences & paragraphs ------------------------------------------- */
+      const boundaries = [];
+      for (const m of text.matchAll(/[.!?…]+(?=[\s"'”’)\]]|$)|[。！？]+|\n\s*\n/gu)) {
+        boundaries.push(m.index + m[0].length);
+      }
+      boundaries.push(text.length);
+      const paragraphCount = text ? text.split(/\n\s*\n/).filter((p) => p.trim()).length : 0;
+
+      /* --- Words ------------------------------------------------------------- */
+      const words = [];
+      const wordCounts = new Map();
+      for (const match of text.matchAll(/[\p{L}\p{N}][\p{L}\p{M}\p{N}'’\-]*/gu)) {
+        const raw = match[0];
+        const lower = raw.toLowerCase().replace(/[’]/g, "'");
+        const lengthInLetters = Array.from(raw).filter((c) => /[\p{L}\p{N}]/u.test(c)).length;
+        const start = match.index;
+        const end = start + raw.length;
+        // The punctuation mark that closes this word's clause sets its orientation.
+        const closing = punctuation.find((p) => p.index >= end);
+        words.push({
+          lower,
+          length: lengthInLetters,
+          start,
+          position: start / length,                  // 0 → beginning of text, 1 → end
+          firstKey: letterKey(Array.from(raw).find((c) => /\p{L}/u.test(c)) || raw[0]),
+          angle: closing ? closing.angle : 0,
+          sentence: 0,
+        });
+        wordCounts.set(lower, (wordCounts.get(lower) || 0) + 1);
+      }
+
+      // Assign words to sentences; drop sentences without words.
+      const sentences = [];
+      let current = [];
+      let b = 0;
+      for (const w of words) {
+        while (b < boundaries.length - 1 && w.start >= boundaries[b]) {
+          if (current.length) sentences.push(current);
+          current = [];
+          b++;
+        }
+        current.push(w);
+      }
+      if (current.length) sentences.push(current);
+      sentences.forEach((s, i) => s.forEach((w) => { w.sentence = i; }));
+
+      const repeatedWords = Array.from(wordCounts, ([word, count]) => ({ word, count }))
+        .filter((w) => w.count > 1)
+        .sort((a, b) => b.count - a.count || words.findIndex((x) => x.lower === a.word) - words.findIndex((x) => x.lower === b.word));
+      repeatedWords.forEach((rw) => { rw.length = words.find((w) => w.lower === rw.word).length; rw.firstKey = words.find((w) => w.lower === rw.word).firstKey; });
+
+      const wordLengths = words.map((w) => w.length);
+      const totalWordLetters = wordLengths.reduce((a, b) => a + b, 0);
+      const averageWordLength = words.length ? totalWordLetters / words.length : 0;
+
+      // Weighted average of punctuation angles → overall orientation.
+      const orientation = punctuation.length
+        ? punctuation.reduce((sum, p) => sum + p.angle, 0) / punctuation.length
+        : 0;
+
+      return {
+        text,                                     // kept only in memory, never displayed as HTML
+        seed: hashString(GENERATOR_VERSION + '|' + text),
+        characterCount: Array.from(text).length,
+        letterCount: letters.length,
+        letters,
+        letterFrequency,
+        repeatedLetters,
+        doubledLetters,
+        distinctLetters: letterFrequency.length,
+        wordCount: words.length,
+        words,
+        wordLengths,
+        averageWordLength,
+        shortestWord: words.length ? Math.min(...wordLengths) : 0,
+        longestWord: words.length ? Math.max(...wordLengths) : 0,
+        uniqueWordCount: wordCounts.size,
+        repeatedWords,
+        sentenceCount: sentences.length,
+        sentences,
+        paragraphCount,
+        punctuation,
+        punctuationCount: punctuation.length,
+        punctuationCounts,
+        orientation,
+      };
+    }
+
+    /* ==========================================================================
+       04  PORTRAIT GENERATION
+       Fixed by the designer: canvas proportions, the position of the head,
+       neck and shoulders, the vocabulary of marks, the palette, the rules.
+       Varied by the writing: scale, repetition, placement, density, layering,
+       orientation, colour distribution and facial geometry within bounds.
+       ========================================================================== */
+
+    /** Choose the dominant colours from the most frequent letters. */
+    function choosePalette(analysis) {
+      const chosen = [];
+      for (const l of analysis.letterFrequency) {
+        const c = letterColor(l.key);
+        if (!chosen.includes(c)) chosen.push(c);
+        if (chosen.length === 5) break;
+      }
+      // Very short writing may not supply five distinct colours: continue
+      // through the palette at a fixed interval from the last colour chosen.
+      let step = chosen.length ? PALETTE.indexOf(chosen[chosen.length - 1]) : 0;
+      while (chosen.length < 5) {
+        step = (step + 5) % PALETTE.length;
+        if (!chosen.includes(PALETTE[step])) chosen.push(PALETTE[step]);
+      }
+      const ground = GROUND;
+      // The darkest of the dominant colours becomes the "deep" tone for shoulders.
+      const lum = (hex) => {
+        const n = parseInt(hex.slice(1), 16);
+        return 0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255);
+      };
+      const byDarkness = chosen.slice().sort((a, b) => lum(a.hex) - lum(b.hex));
+      return { dominant: chosen, ground, deep: byDarkness[0], light: byDarkness[byDarkness.length - 1], lum };
+    }
+
+    /** Pick a colour that differs from those to avoid (keeps neighbours distinct). */
+    function distinctColor(color, avoid) {
+      let i = PALETTE.indexOf(color);
+      let guard = 0;
+      while (avoid.includes(PALETTE[i].hex) && guard < PALETTE.length) {
+        i = (i + 5) % PALETTE.length;
+        guard++;
+      }
+      return PALETTE[i].hex;
+    }
+
+    /** Compute the fixed-but-variable geometry of the face. */
+    function computeGeometry(analysis) {
+      // The outline and centre are seeded by the first sentence only, so the head
+      // settles once that sentence is written instead of shifting with every key.
+      const first = (analysis.sentences[0] || []).map((w) => w.lower).join(' ');
+      const random = createSeededRandom(hashString(GENERATOR_VERSION + '|head|' + first));
+      const rx = mapRange(analysis.averageWordLength || 3, 2, 9, PORTRAIT.headWidthMin, PORTRAIT.headWidthMax);
+      const ry = rx * PORTRAIT.headAspect;
+      const tilt = clamp(analysis.orientation * 0.14, -5, 5);
+      const cx = PORTRAIT.headCenterX + (random() - 0.5) * 22;
+      const cy = PORTRAIT.headCenterY + (random() - 0.5) * 14;
+
+      // Head silhouette: an irregular polygon around an egg shape (narrower chin).
+      const vertices = 18;
+      const head = [];
+      for (let k = 0; k < vertices; k++) {
+        const t = (k / vertices) * Math.PI * 2 - Math.PI / 2;
+        const s = Math.sin(t);
+        const jitter = 1 + (random() - 0.5) * 0.07;
+        const narrowing = s > 0 ? 1 - 0.2 * s * s : 1 - 0.04 * s * s;
+        head.push([cx + Math.cos(t) * rx * narrowing * jitter, cy + s * ry * jitter]);
+      }
+      return { rx, ry, cx, cy, tilt, head, eyeJitter: [random(), random()] };
+    }
+
+    function polygonPath(points) {
+      return 'M' + points.map((p) => r2(p[0]) + ' ' + r2(p[1])).join('L') + 'Z';
+    }
+
+    /** Rule: Letter position → placement · Letter frequency → repetition · Text length → density.
+        The ornamental field is filled in reading order, one cell per character:
+        left to right, top to bottom, like type on a page. Each letter draws its own
+        fixed motif in its own fixed colour, so frequent letters repeat more. Spaces
+        leave cells empty. Nothing is filled that was not written: the field grows
+        as the writing grows, and long writing wraps around in smaller layers. */
+    function drawField(analysis, ctx) {
+      const { width } = PORTRAIT;
+      const areaH = PORTRAIT.height - PORTRAIT.registerHeight;
+      const cols = PORTRAIT.fieldColumns;
+      const cell = width / cols;
+      const rows = Math.floor(areaH / cell);
+      const total = cols * rows;
+      const chars = Array.from(analysis.text);
+      const limit = Math.min(chars.length, total * PORTRAIT.fieldLayersMax);
+      const rotation = analysis.orientation;
+      let out = '';
+      let filled = 0;
+      for (let n = 0; n < limit; n++) {
+        const ch = chars[n];
+        const layer = Math.floor(n / total);                // 0, 1, 2 — each pass is smaller and offset
+        const m = n % total;
+        const col = m % cols;
+        const row = Math.floor(m / cols);
+        const shift = layer * cell * 0.22;
+        const x = col * cell + cell / 2 + shift;
+        const y = row * cell + cell / 2 + shift;
+        const s = cell * 0.28 * (1 - layer * 0.28);
+        if (/\s/.test(ch)) continue;                         // spaces stay empty
+        filled++;
+        const tr = `rotate(${r2(rotation)} ${r2(x)} ${r2(y)})`;
+        if (!/\p{L}/u.test(ch)) {                            // punctuation & digits: a small ink tick
+          out += svgEl('rect', { x: x - 1.2, y: y - s * 0.7, width: 2.4, height: s * 1.4, fill: INK, opacity: 0.55, transform: tr });
+          continue;
+        }
+        const key = letterKey(ch);
+        const color = letterColor(key).hex;
+        const motif = letterMotif(key);
+        const common = { opacity: 0.9 };
+        switch (motif) {
+          case 'ring':
+            out += svgEl('circle', { cx: x, cy: y, r: s, fill: 'none', stroke: color, 'stroke-width': 2.4, ...common });
+            break;
+          case 'square':
+            out += svgEl('rect', { x: x - s * 0.8, y: y - s * 0.8, width: s * 1.6, height: s * 1.6, fill: color, transform: tr, ...common });
+            break;
+          case 'line':
+            out += svgEl('line', { x1: x - s, y1: y + s, x2: x + s, y2: y - s, stroke: color, 'stroke-width': 2.8, 'stroke-linecap': 'square', transform: tr, ...common });
+            break;
+          case 'half-disc':
+            out += svgEl('path', { d: `M${r2(x - s)} ${r2(y + s * 0.4)}A${r2(s)} ${r2(s)} 0 0 1 ${r2(x + s)} ${r2(y + s * 0.4)}Z`, fill: color, transform: tr, ...common });
+            break;
+          case 'cross':
+            out += svgEl('path', { d: `M${r2(x - s)} ${r2(y)}H${r2(x + s)}M${r2(x)} ${r2(y - s)}V${r2(y + s)}`, stroke: color, 'stroke-width': 2.4, transform: tr, ...common });
+            break;
+          default: // pair of dots
+            out += svgEl('circle', { cx: x - s * 0.5, cy: y, r: s * 0.34, fill: color, ...common });
+            out += svgEl('circle', { cx: x + s * 0.5, cy: y, r: s * 0.34, fill: color, ...common });
+        }
+      }
+      ctx.fieldColumns = cols;
+      ctx.fieldCells = total;
+      ctx.fieldFilled = filled;
+      ctx.fieldLayers = Math.max(1, Math.ceil(limit / total));
+      return out;
+    }
+
+    /** Rule: Word length → scale · Letter position → placement · Punctuation → orientation.
+        Every word becomes one fragment behind the head. Its distance along the text
+        sets its angle around the head; its length sets its size and shape; the
+        punctuation that closes its clause sets its rotation. */
+    function drawFragments(analysis, geo, random, ctx) {
+      let words = analysis.words;
+      if (words.length > PORTRAIT.maxFragments) {
+        const step = words.length / PORTRAIT.maxFragments;
+        words = Array.from({ length: PORTRAIT.maxFragments }, (_, i) => words[Math.floor(i * step)]);
+      }
+      ctx.fragmentCount = words.length;
+      let out = '';
+      words.forEach((w, i) => {
+        const size = mapRange(w.length, 1, 12, 12, 78);           // bounded scale
+        // Reading order → a golden-angle spiral outward from the top of the head.
+        // Word 1 sits first, word 2 next, and so on, so earlier words never move.
+        const angle = -Math.PI / 2 + i * 2.39996;
+        const ring = 1.16 + (i / PORTRAIT.maxFragments) * 0.5 + stableRandom('fragment', i, w.lower) * 0.08;
+        const x = geo.cx + Math.cos(angle) * geo.rx * ring * 1.25;
+        const y = geo.cy + Math.sin(angle) * geo.ry * ring;
+        const color = letterColor(w.firstKey).hex;
+        const rot = w.angle;                                         // rotation comes only from punctuation
+        const tr = `rotate(${r2(rot)} ${r2(x)} ${r2(y)})`;
+        if (w.length <= 3) {
+          out += svgEl('circle', { cx: x, cy: y, r: size / 2, fill: color, opacity: 0.92 });
+        } else if (w.length <= 5) {
+          out += svgEl('rect', { x: x - size / 2, y: y - size / 2, width: size, height: size, fill: color, transform: tr });
+        } else if (w.length <= 7) {
+          const h = size * 0.9;
+          out += svgEl('path', { d: `M${r2(x)} ${r2(y - h / 2)}L${r2(x + size / 2)} ${r2(y + h / 2)}L${r2(x - size / 2)} ${r2(y + h / 2)}Z`, fill: color, transform: tr });
+        } else {
+          // long words: a tall bar with an inset line, like a printed rule
+          out += svgEl('rect', { x: x - size * 0.16, y: y - size / 2, width: size * 0.32, height: size, fill: color, transform: tr });
+          out += svgEl('line', { x1: x, y1: y - size / 2 + 4, x2: x, y2: y + size / 2 - 4, stroke: BONE, 'stroke-width': 1.5, transform: tr });
+        }
+      });
+      return out;
+    }
+
+    /** Neck and shoulders. Rule: Paragraph count → shoulder bands. */
+    function drawBody(analysis, geo, pal) {
+      const bottom = PORTRAIT.height - PORTRAIT.registerHeight;
+      const neckW = geo.rx * 0.62;
+      const neckTop = geo.cy + geo.ry * 0.55;
+      const shoulderTop = geo.cy + geo.ry + 58;
+      const sway = geo.tilt * 3;
+      let out = '';
+      // neck
+      out += svgEl('rect', { x: geo.cx - neckW / 2, y: neckTop, width: neckW, height: shoulderTop - neckTop + 20, fill: pal.dominant[1].hex });
+      out += svgEl('rect', { x: geo.cx - neckW / 2, y: neckTop, width: neckW * 0.34, height: shoulderTop - neckTop + 20, fill: INK, opacity: 0.16 });
+      // shoulders: a broad arch, slightly asymmetric with the head's tilt
+      const leftX = 46, rightX = PORTRAIT.width - 46;
+      const shoulders = `M${r2(leftX)} ${bottom}`
+        + `C${r2(leftX + 10)} ${r2(shoulderTop + 40 + sway)} ${r2(geo.cx - geo.rx * 1.1)} ${r2(shoulderTop - 6 + sway)} ${r2(geo.cx - neckW * 0.62)} ${r2(shoulderTop - 14)}`
+        + `L${r2(geo.cx + neckW * 0.62)} ${r2(shoulderTop - 14)}`
+        + `C${r2(geo.cx + geo.rx * 1.1)} ${r2(shoulderTop - 6 - sway)} ${r2(rightX - 10)} ${r2(shoulderTop + 40 - sway)} ${r2(rightX)} ${bottom}Z`;
+      out += svgEl('path', { d: shoulders, fill: pal.deep.hex });
+      // paragraph bands across the shoulders
+      const bands = clamp(analysis.paragraphCount, 1, 6);
+      const span = bottom - shoulderTop;
+      let clip = '';
+      for (let i = 0; i < bands; i++) {
+        const y = shoulderTop + span * (0.3 + (i / bands) * 0.62);
+        clip += svgEl('rect', { x: 0, y, width: PORTRAIT.width, height: Math.max(5, span * 0.05), fill: pal.dominant[(i + 2) % 5].hex, opacity: 0.85 });
+      }
+      out += svgEl('g', { 'clip-path': `url(#${geo.idPrefix}shoulders)` }, clip);
+      geo.shouldersPath = shoulders;
+      geo.shoulderTop = shoulderTop;
+      return out;
+    }
+
+    /** Rule: Repeated words → pattern. Each repeated word becomes a rosette whose
+        petal count is its length and whose colour is its first letter. The rosette
+        recurs once for every repetition, arranged in a collar below the face. */
+    function drawCollar(analysis, geo, pal, ctx) {
+      const reps = analysis.repeatedWords;
+      const items = [];
+      for (const rw of reps) {
+        for (let k = 0; k < rw.count && items.length < PORTRAIT.maxRosettes; k++) items.push(rw);
+        if (items.length >= PORTRAIT.maxRosettes) break;
+      }
+      ctx.rosetteCount = items.length;
+      const y0 = geo.shoulderTop + 14;
+      if (!items.length) {
+        // no repetition: an unbroken line of small marks
+        let out = '';
+        for (let i = 0; i < 9; i++) {
+          const t = i / 8;
+          const x = lerp(geo.cx - geo.rx * 0.95, geo.cx + geo.rx * 0.95, t);
+          out += svgEl('rect', { x: x - 2, y: y0 + Math.sin(t * Math.PI) * 26 - 6, width: 4, height: 12, fill: BONE, opacity: 0.8 });
+        }
+        return out;
+      }
+      let out = '';
+      const n = items.length;
+      const spread = Math.min(geo.rx * 1.15, 50 * n);
+      items.forEach((rw, i) => {
+        const t = n === 1 ? 0.5 : i / (n - 1);
+        const x = lerp(geo.cx - spread, geo.cx + spread, t);
+        const y = y0 + Math.sin(t * Math.PI) * 30;
+        const petals = clamp(rw.length, 3, 12);
+        const radius = mapRange(n, 1, PORTRAIT.maxRosettes, 24, 14);
+        const color = letterColor(rw.firstKey).hex;
+        let g = svgEl('circle', { cx: x, cy: y, r: radius, fill: BONE });
+        for (let p = 0; p < petals; p++) {
+          const a = (p / petals) * Math.PI * 2 + analysis.orientation * Math.PI / 180;
+          g += svgEl('circle', { cx: x + Math.cos(a) * radius * 0.62, cy: y + Math.sin(a) * radius * 0.62, r: radius * 0.24, fill: color });
+        }
+        g += svgEl('circle', { cx: x, cy: y, r: radius * 0.26, fill: INK });
+        out += g;
+      });
+      return out;
+    }
+
+    /** Rule: Sentence structure → layering · Word length → scale.
+        Each sentence becomes a horizontal band across the face (height ∝ its
+        word count). Inside the band, each word becomes a cell (width ∝ its length)
+        coloured by its first letter. Cells of repeated words carry a stripe pattern. */
+    function drawFace(analysis, geo, pal, random, ctx) {
+      const top = geo.cy - geo.ry * 1.05;
+      const bottom = geo.cy + geo.ry * 1.05;
+      const left = geo.cx - geo.rx * 1.1;
+      const right = geo.cx + geo.rx * 1.1;
+      let defs = '';
+      let body = '';
+
+      // Group sentences into at most maxFaceBands bands.
+      let groups = analysis.sentences.length ? analysis.sentences.map((s) => s.slice()) : [[]];
+      while (groups.length > PORTRAIT.maxFaceBands) {
+        // merge the shortest adjacent pair
+        let best = 0;
+        for (let i = 1; i < groups.length - 1; i++) {
+          if (groups[i].length + groups[i + 1].length < groups[best].length + groups[best + 1].length) best = i;
+        }
+        groups.splice(best, 2, groups[best].concat(groups[best + 1]));
+      }
+      ctx.faceBands = groups.length;
+
+      const repeated = new Set(analysis.repeatedWords.map((r) => r.word));
+      // Stripe patterns for repeated words (orientation from punctuation).
+      analysis.repeatedWords.slice(0, 6).forEach((rw, i) => {
+        const gap = clamp(rw.length * 2 + 4, 6, 22);
+        defs += svgEl('pattern', {
+          id: `${geo.idPrefix}rep${i}`, width: gap, height: gap, patternUnits: 'userSpaceOnUse',
+          patternTransform: `rotate(${r2(45 + analysis.orientation)})`,
+        }, svgEl('rect', { x: 0, y: 0, width: gap * 0.42, height: gap, fill: BONE, opacity: 0.75 }));
+      });
+      const patternFor = (lower) => {
+        const idx = analysis.repeatedWords.slice(0, 6).findIndex((r) => r.word === lower);
+        return idx >= 0 ? `url(#${geo.idPrefix}rep${idx})` : null;
+      };
+
+      const weights = groups.map((g) => Math.max(1, g.length) + 2);   // +2 so short sentences stay visible
+      const weightSum = weights.reduce((a, b) => a + b, 0);
+      let y = top;
+      let prevRow = [];
+      let cellCount = 0;
+      groups.forEach((group, gi) => {
+        const h = ((bottom - top) * weights[gi]) / weightSum;
+        // Merge words when a band holds more than maxCellsPerBand.
+        let cells = group.length ? group.map((w) => [w]) : [[]];
+        while (cells.length > PORTRAIT.maxCellsPerBand) {
+          let best = 0;
+          for (let i = 1; i < cells.length - 1; i++) {
+            const len = (c) => c.reduce((s, w) => s + w.length, 0);
+            if (len(cells[i]) + len(cells[i + 1]) < len(cells[best]) + len(cells[best + 1])) best = i;
+          }
+          cells.splice(best, 2, cells[best].concat(cells[best + 1]));
+        }
+        const lengths = cells.map((c) => Math.max(1, c.reduce((s, w) => s + w.length, 0)) + 1);
+        const total = lengths.reduce((a, b) => a + b, 0);
+        let x = left;
+        const row = [];
+        cells.forEach((c, ci) => {
+          const w = ((right - left) * lengths[ci]) / total;
+          const key = c[0] ? c[0].firstKey : (analysis.letterFrequency[0] || { key: 'a' }).key;
+          const avoid = [row[ci - 1], prevRow[Math.min(ci, prevRow.length - 1)]].filter(Boolean);
+          const fill = distinctColor(letterColor(key), avoid);
+          row.push(fill);
+          body += svgEl('rect', { x, y, width: w + 0.6, height: h + 0.6, fill });
+          const pat = c.length === 1 && repeated.has(c[0].lower) ? patternFor(c[0].lower) : null;
+          if (pat) body += svgEl('rect', { x, y, width: w, height: h, fill: pat });
+          // Letter slices: one thin division per letter, so word length stays legible.
+          const letterTotal = lengths[ci] - 1;
+          if (letterTotal > 1 && letterTotal <= 24) {
+            for (let k = 1; k < letterTotal; k++) {
+              const lx = x + (w * k) / letterTotal;
+              body += svgEl('line', { x1: lx, y1: y + h * 0.08, x2: lx, y2: y + h * 0.92, stroke: INK, 'stroke-width': 0.8, opacity: 0.22 });
+            }
+          }
+          x += w;
+          cellCount++;
+        });
+        prevRow = row;
+        y += h;
+      });
+      ctx.faceCells = cellCount;
+
+      // Rule: Letter position → placement. The first appearance of each of the three
+      // most frequent letters places a large translucent disc (layered colour field).
+      analysis.letterFrequency.slice(0, 3).forEach((l, i) => {
+        const a = -Math.PI / 2 + l.firstPosition * Math.PI * 2;
+        const dx = Math.cos(a) * geo.rx * 0.55;
+        const dy = Math.sin(a) * geo.ry * 0.55;
+        const r = geo.rx * (0.95 - i * 0.2);
+        body += svgEl('circle', { cx: geo.cx + dx, cy: geo.cy + dy, r, fill: letterColor(l.key).hex, opacity: 0.22, 'mix-blend-mode': 'multiply' });
+      });
+
+      // Rule: Word count → density. Fine marks on a lattice inside the face.
+      const marks = Math.round(clamp(10 + analysis.wordCount * 2, 10, PORTRAIT.maxMarks));
+      ctx.markCount = marks;
+      const cols = Math.ceil(Math.sqrt(marks * 0.8));
+      const rowsN = Math.ceil(marks / cols);
+      for (let i = 0; i < marks; i++) {
+        const c = i % cols;
+        const rr = Math.floor(i / cols);
+        const mx = lerp(left + 20, right - 20, (c + 0.5) / cols) + (stableRandom('mx', i) - 0.5) * 14;
+        const my = lerp(top + 20, bottom - 20, (rr + 0.5) / rowsN) + (stableRandom('my', i) - 0.5) * 14;
+        const letter = analysis.letters.length ? analysis.letters[Math.floor((i / marks) * analysis.letters.length)] : null;
+        body += svgEl('circle', { cx: mx, cy: my, r: 1.6 + (letter ? (alphabetIndex(letter.key) % 3) * 0.6 : 0), fill: i % 4 === 0 ? BONE : INK, opacity: 0.55 });
+      }
+
+      defs += svgEl('clipPath', { id: `${geo.idPrefix}head` }, svgEl('path', { d: polygonPath(geo.head) }));
+      const face = svgEl('g', { 'clip-path': `url(#${geo.idPrefix}head)` },
+        svgEl('rect', { x: left, y: top, width: right - left, height: bottom - top, fill: pal.light.hex }) + body);
+      const outline = svgEl('path', { d: polygonPath(geo.head), fill: 'none', stroke: INK, 'stroke-width': 1.6, opacity: 0.85 });
+      return { defs, svg: face + outline };
+    }
+
+    /** Eyes, brows, central axis and mouth: the fixed facial structure, varied
+        within bounds by the writing. */
+    function drawFeatures(analysis, geo, pal, random, ctx) {
+      const words = analysis.words;
+      const half = Math.ceil(words.length / 2);
+      const avg = (list) => (list.length ? list.reduce((s, w) => s + w.length, 0) / list.length : 3);
+      // Rule: Word length → scale. Left eye from the first half of the words, right eye from the second.
+      const leftR = mapRange(avg(words.slice(0, half)), 1, 9, 20, 40);
+      const rightR = mapRange(avg(words.slice(half)) || avg(words), 1, 9, 20, 40);
+      // Rule: distinct letters → number of rings in each eye.
+      const rings = 2 + Math.min(4, Math.floor(analysis.distinctLetters / 5));
+      ctx.eyeRings = rings;
+      ctx.eyeSizes = [leftR, rightR];
+      const eyeY = geo.cy - geo.ry * 0.14;
+      const gapX = geo.rx * 0.44;
+      const ringColors = pal.dominant;
+      let out = '';
+
+      // Two eye structures with fixed, deliberate asymmetry (Klee): the left eye sits
+      // in a square frame, the right in a lens. Rings are concentric (Delaunay).
+      const eye = (x, y, r, flip) => {
+        let g = '';
+        const w = r * 1.55;
+        const h = r * 1.02;
+        if (!flip) {
+          g += svgEl('rect', { x: x - r * 1.18, y: y - r * 1.18, width: r * 2.36, height: r * 2.36, fill: BONE, stroke: INK, 'stroke-width': 1.6 });
+        } else {
+          g += svgEl('path', { d: `M${r2(x - w)} ${r2(y)}Q${r2(x)} ${r2(y - h * 1.6)} ${r2(x + w)} ${r2(y)}Q${r2(x)} ${r2(y + h * 1.6)} ${r2(x - w)} ${r2(y)}Z`, fill: BONE, stroke: INK, 'stroke-width': 1.6 });
+        }
+        for (let i = 0; i < rings; i++) {
+          const rr = r * (1 - i / (rings + 0.6)) * 0.9;
+          g += svgEl('circle', { cx: x, cy: y, r: rr, fill: ringColors[(i + (flip ? 1 : 0)) % ringColors.length].hex });
+        }
+        const pa = (analysis.orientation * Math.PI) / 180;
+        g += svgEl('circle', { cx: x + Math.cos(pa) * r * 0.18, cy: y + Math.sin(pa) * r * 0.18, r: r * 0.22, fill: INK });
+        // brow — a thin bar rotated by the overall punctuation orientation
+        const browAngle = (flip ? -1 : 1) * (3 + analysis.orientation * 0.25);
+        const by = y - r * 1.55;
+        g += svgEl('rect', { x: x - w * 0.75, y: by, width: w * 1.5, height: 4, fill: INK, transform: `rotate(${r2(browAngle)} ${r2(x)} ${r2(by)})` });
+        return g;
+      };
+      const lx = geo.cx - gapX;
+      const rxp = geo.cx + gapX;
+      out += eye(lx, eyeY + (geo.eyeJitter[0] - 0.5) * 8, leftR, false);
+      out += eye(rxp, eyeY + (geo.eyeJitter[1] - 0.5) * 8, rightR, true);
+
+      // Central axis (nose): a narrow column with a triangular base.
+      const noseTop = eyeY - geo.ry * 0.05;
+      const noseBottom = geo.cy + geo.ry * 0.3;
+      out += svgEl('rect', { x: geo.cx - 5, y: noseTop, width: 10, height: noseBottom - noseTop, fill: pal.deep.hex, opacity: 0.9 });
+      const dir = analysis.orientation >= 0 ? 1 : -1;
+      out += svgEl('path', { d: `M${r2(geo.cx - 5)} ${r2(noseBottom - 30)}L${r2(geo.cx + dir * 30)} ${r2(noseBottom)}L${r2(geo.cx - 5)} ${r2(noseBottom)}Z`, fill: pal.dominant[2].hex, stroke: INK, 'stroke-width': 1.2 });
+
+      // Mouth: one segment per word of the first sentence; width ∝ word length.
+      const first = (analysis.sentences[0] || []).slice(0, 9);
+      const mouthY = geo.cy + geo.ry * 0.53;
+      const mouthW = clamp(first.reduce((s, w) => s + w.length, 0) * 9 + first.length * 6, 70, geo.rx * 1.15);
+      const unit = mouthW / Math.max(1, first.reduce((s, w) => s + w.length + 0.6, 0));
+      let mx = geo.cx - mouthW / 2;
+      out += svgEl('rect', { x: geo.cx - mouthW / 2 - 8, y: mouthY - 1, width: mouthW + 16, height: 2, fill: INK });
+      first.forEach((w, i) => {
+        const sw = w.length * unit;
+        const sh = 12 + (w.length % 4) * 5;
+        out += svgEl('rect', { x: mx, y: mouthY - (i % 2 ? 0 : sh), width: Math.max(4, sw), height: sh, fill: i % 2 ? pal.deep.hex : letterColor(w.firstKey).hex === pal.light.hex ? PALETTE[2].hex : letterColor(w.firstKey).hex });
+        mx += sw + unit * 0.6;
+      });
+      ctx.mouthSegments = first.length;
+      return out;
+    }
+
+    /** The measurement register: one vertical stripe per letter, in reading order,
+        coloured by the letter's palette colour, height by its alphabet position.
+        A literal record of what the system read; it lengthens as you write. */
+    function drawRegister(analysis) {
+      const top = PORTRAIT.height - PORTRAIT.registerHeight;
+      let out = svgEl('rect', { x: 0, y: top, width: PORTRAIT.width, height: PORTRAIT.registerHeight, fill: BONE });
+      out += svgEl('line', { x1: 0, y1: top, x2: PORTRAIT.width, y2: top, stroke: INK, 'stroke-width': 1 });
+      let letters = analysis.letters;
+      if (letters.length > PORTRAIT.maxRegisterTicks) {
+        const step = letters.length / PORTRAIT.maxRegisterTicks;
+        letters = Array.from({ length: PORTRAIT.maxRegisterTicks }, (_, i) => letters[Math.floor(i * step)]);
+      }
+      const x0 = 28, x1 = PORTRAIT.width - 28;
+      const stepX = Math.min(6, (x1 - x0) / Math.max(1, letters.length));   // fixed width until the strip is full
+      const base = top + 44;
+      letters.forEach((l, i) => {
+        const h = 8 + ((alphabetIndex(l.key) % 26) / 25) * 28;
+        out += svgEl('rect', { x: x0 + i * stepX, y: base - h, width: Math.max(1.2, stepX * 0.82), height: h, fill: letterColor(l.key).hex });
+      });
+      return out;
+    }
+
+    /**
+     * Build the complete portrait.
+     * @returns {{ svg: string, context: object }}
+     */
+    function generatePortrait(analysis, portraitId) {
+      const random = createSeededRandom(analysis.seed);
+      const pal = choosePalette(analysis);
+      const geo = computeGeometry(analysis);
+      geo.idPrefix = portraitId ? `mtd${pad3(portraitId)}-` : 'mtd-draft-';
+      const ctx = { palette: pal, geometry: geo };
+
+      const field = drawField(analysis, ctx);
+      const fragments = drawFragments(analysis, geo, random, ctx);
+      const body = drawBody(analysis, geo, pal);
+      const collar = drawCollar(analysis, geo, pal, ctx);
+      const face = drawFace(analysis, geo, pal, random, ctx);
+      const features = drawFeatures(analysis, geo, pal, random, ctx);
+      const register = drawRegister(analysis);
+
+      const W = PORTRAIT.width;
+      const H = PORTRAIT.height;
+      const titleId = `${geo.idPrefix}title`;
+      const descId = `${geo.idPrefix}desc`;
+      const defs = svgEl('defs', {},
+        svgEl('clipPath', { id: `${geo.idPrefix}frame` }, svgEl('rect', { x: 0, y: 0, width: W, height: H - PORTRAIT.registerHeight })) +
+        svgEl('clipPath', { id: `${geo.idPrefix}shoulders` }, svgEl('path', { d: geo.shouldersPath })) +
+        face.defs);
+
+      const tilt = `rotate(${r2(geo.tilt)} ${r2(geo.cx)} ${r2(geo.cy)})`;
+      const layer = (i, content, extra = {}) => svgEl('g', { class: 'layer', style: `--i:${i}`, ...extra }, content);
+
+      const svg = svgEl('svg', {
+        xmlns: 'http://www.w3.org/2000/svg',
+        viewBox: `0 0 ${W} ${H}`,
+        width: W,
+        height: H,
+        preserveAspectRatio: 'xMidYMid slice',
+        role: 'img',
+        'aria-labelledby': `${titleId} ${descId}`,
+      },
+        svgEl('title', { id: titleId }, 'More Than Data — portrait') +
+        svgEl('desc', { id: descId }, `A computational artwork: an abstract portrait composition generated from measurable characteristics of a piece of writing (${analysis.wordCount} words, ${analysis.sentenceCount} sentences, ${analysis.letterCount} letters). It is not a likeness of the writer and does not interpret what the words mean.`) +
+        defs +
+        svgEl('g', { 'clip-path': `url(#${geo.idPrefix}frame)` },
+          layer(0, svgEl('rect', { x: 0, y: 0, width: W, height: H, fill: pal.ground.hex }) + field) +
+          layer(1, fragments) +
+          layer(2, body) +
+          layer(3, collar) +
+          layer(4, face.svg, { transform: tilt }) +
+          layer(5, features, { transform: tilt })) +
+        layer(6, register));
+
+      return { svg, context: ctx };
+    }
+
+    /* ==========================================================================
+       05  INTERFACE
+       The portrait is drawn as you write. The right side stays plain gold until
+       the writing contains a letter or number. Nothing is kept: the writing and
+       the portrait exist only on this page.
+       ========================================================================== */
+
+    const page = { svg: null };   // the portrait currently shown (in memory only)
+
+    function initInterface() {
+      const $ = (id) => document.getElementById(id);
+      const input = $('writing');
+      const area = $('writing-area');
+      const stage = $('portrait-stage');
+      const empty = $('portrait-empty');
+      const reflection = $('reflection');
+      const download = $('download');
+      const count = $('count');
+
+      const updateCount = () => {
+        const text = input.value.trim();
+        const words = text ? (text.match(/[\p{L}\p{N}][\p{L}\p{M}\p{N}'’\-]*/gu) || []).length : 0;
+        count.textContent = `${String(words).padStart(2, '0')} ${words === 1 ? 'word' : 'words'}`;
+        area.classList.toggle('has-text', input.value.length > 0);
+      };
+
+      const render = () => {
+        const analysis = input.value.trim() ? analyzeText(input.value) : null;
+        const hasPortrait = !!analysis && (analysis.letterCount > 0 || analysis.wordCount > 0);
+        if (!hasPortrait) {
+          stage.replaceChildren();                // plain gold
+          page.svg = null;
+        } else {
+          // Parsed as SVG, never innerHTML. The markup holds only generated
+          // numbers — the participant's text is never placed in it.
+          page.svg = generatePortrait(analysis, null).svg;
+          const doc = new DOMParser().parseFromString(page.svg, 'image/svg+xml');
+          stage.replaceChildren(document.importNode(doc.documentElement, true));
+        }
+        empty.hidden = hasPortrait;
+        reflection.hidden = !hasPortrait;
+        download.hidden = !hasPortrait;
+      };
+
+      let frame = 0;
+      input.addEventListener('input', () => {
+        updateCount();
+        cancelAnimationFrame(frame);
+        frame = requestAnimationFrame(render);
+      });
+
+      $('clear').addEventListener('click', () => {
+        input.value = '';
+        updateCount();
+        render();
+        input.focus();
+      });
+
+      download.addEventListener('click', downloadPortrait);
+
+      /* How It Works / About panels */
+      document.querySelectorAll('[data-open-panel]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+          const panel = document.getElementById(link.dataset.openPanel);
+          if (panel && typeof panel.showModal === 'function') {
+            event.preventDefault();
+            panel.showModal();
+            panel.scrollTop = 0;
+          }
+        });
+      });
+      document.querySelectorAll('[data-close-panel]').forEach((button) => {
+        button.addEventListener('click', () => button.closest('dialog').close());
+      });
+
+      updateCount();
+      render();
+      input.focus();
+    }
+
+    /* ==========================================================================
+       06  DOWNLOAD
+       The PNG (1600 × 2000) is made in the browser from the portrait on screen.
+       Nothing is uploaded.
+       ========================================================================== */
+
+    function downloadPortrait() {
+      if (!page.svg) return;
+      const scale = 2;
+      const url = URL.createObjectURL(new Blob([page.svg], { type: 'image/svg+xml' }));
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        canvas.width = PORTRAIT.width * scale;
+        canvas.height = PORTRAIT.height * scale;
+        canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+        URL.revokeObjectURL(url);
+        canvas.toBlob((blob) => {
+          if (!blob) return;
+          const link = document.createElement('a');
+          link.href = URL.createObjectURL(blob);
+          link.download = 'more-than-data-portrait.png';
+          document.body.append(link);
+          link.click();
+          link.remove();
+          setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+        }, 'image/png');
+      };
+      img.onerror = () => URL.revokeObjectURL(url);
+      img.src = url;
+    }
+
+    if (typeof document !== 'undefined') {
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initInterface);
+      else initInterface();
+    }
+  </script>
+</body>
+</html>
